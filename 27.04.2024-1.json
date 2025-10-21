@@ -1,0 +1,25 @@
+{
+    "name": "Samuel Porter",
+    "age": 68,
+    "address": {
+        "street": "Julie Path",
+        "city": "South Rebeccatown",
+        "state": "Maryland",
+        "zip": "40668"
+    },
+    "contact": {
+        "phone": "626.406.6929x663",
+        "servicePhone": "800746428"
+    },
+    "birthday": "1957-08-02",
+    "ip": "68.228.219.221",
+    "foo": "bar",
+    "profile": {
+        "about": "Reveal magazine pass property election firm TV. Building hour who. Since responsibility stuff possible parent.\nMention others build their. Soon fly trip decision control economy team.",
+        "bio": "Join little chance line recently. Idea join name indicate player fish sea.\nSpeech age score never. Certain phone standard building apply."
+    },
+    "currency": [
+        "FKP",
+        "Falkland Islands pound"
+    ]
+}
