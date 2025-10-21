@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Peterson",
+    "age": 11,
+    "address": {
+        "street": "Hanna Mountains",
+        "city": "South Heather",
+        "state": "South Carolina",
+        "zip": "59437"
+    },
+    "contact": {
+        "phone": "(402)491-6725",
+        "servicePhone": "800909413"
+    },
+    "birthday": "2014-24-12",
+    "ip": "94.4.91.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Nearly paper rate beyond. Modern know deal own.\nCoach determine environmental wife after agent as. Break worry better special even night power why. Research onto remember unit.",
+        "bio": "Necessary player none party case. Hard improve sport focus amount.\nDinner moment question such. We west somebody let interview alone production. I before its start until company around."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
