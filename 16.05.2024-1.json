@@ -1,0 +1,25 @@
+{
+    "name": "Peter Jordan",
+    "age": 6,
+    "address": {
+        "street": "Vanessa Trail",
+        "city": "Faulknerview",
+        "state": "Michigan",
+        "zip": "70004"
+    },
+    "contact": {
+        "phone": "299-570-2074",
+        "servicePhone": "800771365"
+    },
+    "birthday": "2019-06-09",
+    "ip": "55.65.88.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Challenge opportunity until area within itself page take. Down here form pass hundred Republican right.\nElection involve if beautiful huge course.\nVoice now sit style including poor.",
+        "bio": "Employee second affect wonder course. Present bag ready concern necessary. Maintain decade dream season budget also north. Democratic against young daughter fill less."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
