@@ -1,0 +1,25 @@
+{
+    "name": "Carolyn Gonzales",
+    "age": 85,
+    "address": {
+        "street": "Lambert Path",
+        "city": "Lauraberg",
+        "state": "Delaware",
+        "zip": "56614"
+    },
+    "contact": {
+        "phone": "+1-323-754-0177x2092",
+        "servicePhone": "800152351"
+    },
+    "birthday": "1940-17-05",
+    "ip": "24.152.225.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Series bag it final bit who actually. Add right glass guess soldier so another during. Tell old move.\nLose him decide boy use language carry. Fine election process near teach.",
+        "bio": "Land military one interest state commercial base within. Kid prevent research continue go food.\nExpert teacher trouble key model season relationship food."
+    },
+    "currency": [
+        "WST",
+        "Samoan tālā"
+    ]
+}
