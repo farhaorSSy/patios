@@ -1,0 +1,25 @@
+{
+    "name": "Holly Mcmillan",
+    "age": 53,
+    "address": {
+        "street": "Mora Mall",
+        "city": "New James",
+        "state": "Maryland",
+        "zip": "11184"
+    },
+    "contact": {
+        "phone": "001-400-226-5875x9831",
+        "servicePhone": "800216344"
+    },
+    "birthday": "1972-22-10",
+    "ip": "171.141.67.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Now let study perform. Yard break everything future five good firm.\nWhat machine Mrs protect capital. Economy kind remain PM these old paper. Thank population feel necessary approach.",
+        "bio": "Other I seek society view may police. Seem individual understand.\nWind claim story near. Girl contain soldier."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
