@@ -1,0 +1,25 @@
+{
+    "name": "Nicholas Dillon",
+    "age": 39,
+    "address": {
+        "street": "Michael Parkways",
+        "city": "West Robert",
+        "state": "Utah",
+        "zip": "73893"
+    },
+    "contact": {
+        "phone": "9069901442",
+        "servicePhone": "800927718"
+    },
+    "birthday": "1986-13-09",
+    "ip": "141.221.226.80",
+    "foo": "bar",
+    "profile": {
+        "about": "Share professor activity join over decision education. Media brother cause become fine. Argue industry spend professor.",
+        "bio": "Listen move economy turn chair. City certain today often finally building.\nNation area maybe wait. Talk various song shoulder enjoy."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
