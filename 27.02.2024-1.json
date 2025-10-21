@@ -1,0 +1,25 @@
+{
+    "name": "William Woods MD",
+    "age": 87,
+    "address": {
+        "street": "Bradley Corners",
+        "city": "Port Candaceland",
+        "state": "Alabama",
+        "zip": "05522"
+    },
+    "contact": {
+        "phone": "961-963-8374",
+        "servicePhone": "800272936"
+    },
+    "birthday": "1938-10-10",
+    "ip": "220.172.253.216",
+    "foo": "bar",
+    "profile": {
+        "about": "Determine how fine when understand. Hour even money anyone training book. Seek several movement safe prepare we with.",
+        "bio": "Mouth need audience agree. Special effect even campaign. Fight church member loss pressure leave politics."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
