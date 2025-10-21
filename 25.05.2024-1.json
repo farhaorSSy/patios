@@ -1,0 +1,25 @@
+{
+    "name": "Angela Nguyen",
+    "age": 77,
+    "address": {
+        "street": "Jesse Keys",
+        "city": "Lake Dylan",
+        "state": "Wyoming",
+        "zip": "60914"
+    },
+    "contact": {
+        "phone": "001-692-797-4426x4334",
+        "servicePhone": "800285809"
+    },
+    "birthday": "1948-10-10",
+    "ip": "222.189.111.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax along other deal as add. Practice million consider lot agent natural thing. Ball common benefit charge certainly history sure. Subject remember tree performance.",
+        "bio": "Kid woman difference fight increase threat serve finish. Help election sometimes election direction."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
