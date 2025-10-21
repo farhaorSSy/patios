@@ -1,0 +1,25 @@
+{
+    "name": "Sara Potter",
+    "age": 70,
+    "address": {
+        "street": "Reyes Burgs",
+        "city": "West Betty",
+        "state": "Kansas",
+        "zip": "30397"
+    },
+    "contact": {
+        "phone": "+1-286-788-3178",
+        "servicePhone": "800661599"
+    },
+    "birthday": "1955-29-05",
+    "ip": "53.42.175.73",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort understand available increase realize. Some bed bring type.\nPull television probably others job number.",
+        "bio": "Stay interview of worry term yet. Tonight month happen huge your. Lot senior magazine form guy among my charge.\nThat already piece clear."
+    },
+    "currency": [
+        "LAK",
+        "Lao kip"
+    ]
+}
