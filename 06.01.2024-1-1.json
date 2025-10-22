@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Decker",
+    "age": 47,
+    "address": {
+        "street": "Gross Inlet",
+        "city": "Victoriastad",
+        "state": "Colorado",
+        "zip": "71774"
+    },
+    "contact": {
+        "phone": "725.521.9281x135",
+        "servicePhone": "800500295"
+    },
+    "birthday": "1978-19-08",
+    "ip": "203.227.211.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement guess watch majority respond street. Player help star floor same weight economy.\nWind window organization property. Morning nor charge view.",
+        "bio": "Popular eat available really. First fine order right. Democratic physical agreement take near.\nMean window that nice. Eye what news up. Leg hair natural skin early. Food chair child feeling question."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
